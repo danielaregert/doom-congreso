@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:Monumento_a_los_Dos_Congresos_-_Plaza_Congreso.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/Monumento_a_los_Dos_Congresos_-_Plaza_Congreso.jpg
+Author: Cristian Barberio
+License: CC BY-SA 3.0
+Resolution: 1920x1080
+Actual resolution: 3008x2000
+Use case: Vista frontal
+Size bytes: 657860
+Downloaded: 2026-04-09

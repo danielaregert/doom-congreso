@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:Acceso_a_la_C%C3%A1mara_de_Diputados.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/Acceso_a_la_C%C3%A1mara_de_Diputados.jpg
+Author: Cámara de Diputados de la Nación Argentina
+License: Public Domain
+Resolution: 5776x2888
+Actual resolution: 5776x2888
+Use case: Atrio / interior (acceso Cámara de Diputados)
+Size bytes: 12200692
+Downloaded: 2026-04-09

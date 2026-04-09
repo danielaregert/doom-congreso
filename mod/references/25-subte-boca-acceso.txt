@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:Boca_de_acceso_Est_Congreso_01.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/Boca_de_acceso_Est_Congreso_01.jpg
+Author: Gastón Cuello
+License: CC BY-SA 4.0
+Resolution: 3456x4608
+Actual resolution: 3456x4608
+Use case: Boca de acceso al subte
+Size bytes: 3726013
+Downloaded: 2026-04-09

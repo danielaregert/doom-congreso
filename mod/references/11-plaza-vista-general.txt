@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:Plaza_del_Congreso%2C_Buenos_Aires_%286370178153%29.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_del_Congreso%2C_Buenos_Aires_%286370178153%29.jpg
+Author: Liam Quinn
+License: CC BY-SA 2.0
+Resolution: 5616x3744
+Actual resolution: 5616x3744
+Use case: Vista general de la plaza
+Size bytes: 10210859
+Downloaded: 2026-04-09

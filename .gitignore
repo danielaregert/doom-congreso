@@ -1,0 +1,28 @@
+# Assets grandes / descargables
+web/assets/doom1.wad
+web/assets/freedoom*.wad
+web/assets/*.jsdos
+
+# Exports intermedios
+mod/references/*.jpg
+mod/references/*.jpeg
+mod/references/*.png
+mod/references/*.osm
+!mod/references/README.md
+
+# Editor de mapas
+*.dbs
+*.bak
+*.backup*
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Build outputs
+mod/build/

@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:La_plaza_y_el_Congreso.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/La_plaza_y_el_Congreso.jpg
+Author: Sebacamalli
+License: CC BY-SA 4.0
+Resolution: 4608x3456
+Actual resolution: 4608x3456
+Use case: La plaza y el Congreso (atardecer, alta res)
+Size bytes: 3837062
+Downloaded: 2026-04-09

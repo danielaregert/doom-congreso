@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:Congreso_Nacional%2C_Monumento_a_los_2_Congresos_y_Fuentes_-_panoramio.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/Congreso_Nacional%2C_Monumento_a_los_2_Congresos_y_Fuentes_-_panoramio.jpg
+Author: Cristian Barberio
+License: CC BY-SA 3.0
+Resolution: 1920x1080
+Actual resolution: 1920x1080
+Use case: Congreso + Monumento + Fuentes
+Size bytes: 1001662
+Downloaded: 2026-04-09

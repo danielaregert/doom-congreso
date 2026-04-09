@@ -1,0 +1,9 @@
+URL: https://commons.wikimedia.org/wiki/File:Congreso_Nacional_reflejado_en_el_Edificio_Anexo.jpg
+Direct URL: https://commons.wikimedia.org/wiki/Special:FilePath/Congreso_Nacional_reflejado_en_el_Edificio_Anexo.jpg
+Author: Matías Profeta
+License: CC BY-SA 4.0
+Resolution: 2955x3939
+Actual resolution: 2955x3939
+Use case: Reflejo / contexto con Edificio Anexo
+Size bytes: 6834298
+Downloaded: 2026-04-09
